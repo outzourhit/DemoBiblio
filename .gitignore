@@ -1,0 +1,7 @@
+# Dossier des fichiers compilés
+bin/
+
+# fichiers et dossiers de config
+.classpath
+.project
+.settings/
