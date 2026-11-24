@@ -13,5 +13,11 @@ public class Bibliotheque {
 	public List<Livre> getLivres() {
 		return livres;
 	}
-	
+	public Livre rechercherParTitre(String titre) {
+		for(Livre livre : livres) {
+			if(livre.getTitre().equalsIgnoreCase(titre))
+				return livre;
+		}
+		return null;
+	}
 }
